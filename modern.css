@@ -38,8 +38,8 @@ p{color:var(--muted)}
 .outline:hover{background:white}
 .photo{position:absolute;inset:0 0 0 43%;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000d 7%,black 11%)}
 .photo{touch-action:pan-y pinch-zoom}
-.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:49% 35%;display:block;opacity:0;pointer-events:none;transition:opacity .85s ease;transform-origin:50% 40%;animation:camera 12s ease-in-out infinite alternate}
-.photo img.current{opacity:1;z-index:1}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:49% 35%;display:block;opacity:0;pointer-events:none;transform-origin:50% 40%;animation:camera 12s ease-in-out infinite alternate}
+.photo img.current{opacity:1;z-index:1;transition:opacity .85s ease}
 .photo img.previous{opacity:1;transition:none}
 @keyframes camera{to{transform:scale(1.025)}}
 .photo.paused img{animation-play-state:paused}
@@ -50,7 +50,7 @@ p{color:var(--muted)}
 .slideControls button:hover{background:#ffffff24}
 #motion{width:42px}
 #motion svg{width:17px;height:17px}
-@media(prefers-reduced-motion:reduce){.photo img,.slideControls button[aria-pressed]::before{animation:none;transition:none}}
+@media(prefers-reduced-motion:reduce){.photo img,.photo img.current,.slideControls button[aria-pressed]::before{animation:none;transition:none}}
 
 .info{border-bottom:1px solid var(--line)}
 .facts{display:grid;grid-template-columns:repeat(3,1fr);padding:36px 0}
