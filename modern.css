@@ -174,3 +174,14 @@ h1{font-size:clamp(2.65rem,11.3vw,3.6rem);margin:14px 0}
  .warranty>p{font-size:1rem}
  .makers{margin-top:24px}
 }
+.ratings{display:flex;align-items:center;justify-content:space-between;gap:40px}
+.ratings>div{max-width:695px}
+.score{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;font-weight:700}
+.score strong{font-size:2.55rem;letter-spacing:-.05em;line-height:1.2}
+.stars{font:32px/1 Arial,sans-serif;letter-spacing:2px;background:linear-gradient(90deg,#f6ae09 94%,#dce4ef 94%);background-clip:text;-webkit-background-clip:text;color:transparent}
+.ratings .asof{font-size:.84rem;margin:6px 0 22px}
+.ratings .actions{flex-wrap:wrap}
+.qrBox{display:grid;justify-items:center;gap:10px;padding:20px;border:1px solid var(--line);border-radius:18px;color:var(--blue);font-size:.9rem;font-weight:700}
+.qrBox:hover{border-color:var(--blue)}
+@media(max-width:850px){.ratings{flex-direction:column;align-items:start;gap:24px}.ratings .actions{justify-content:start}.qrBox{display:flex;border:none;padding:0}.qrBox img{width:80px;height:80px}}
+@media(max-width:560px){.ratings .button{width:100%}.score strong{font-size:2rem}.stars{font-size:26px}.score{gap:4px 10px}.score span:last-child{font-size:.9rem}}
