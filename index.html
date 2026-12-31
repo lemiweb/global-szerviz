@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head><meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; connect-src 'none'; base-uri 'none'">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Global Szerviz | Háztartásigép-javítás Hódmezővásárhelyen</title>
+<meta name="description" content="Háztartási kis- és nagygépek, kávégépek javítása Hódmezővásárhelyen. Helyszíni kiszállás és szerviz a Zrínyi utca 7. alatt.">
+<meta property="og:title" content="Global Szerviz | Háztartásigép-javítás Hódmezővásárhelyen">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://lemiweb.github.io/global-szerviz/kavegep.webp">
+<meta property="og:image:alt" content="A szerviz munkatársa egy automata kávégép főzőegységét vizsgálja.">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" href="feher-mosogep.webp" as="image">
+<link rel="stylesheet" href="modern.css">
+<script defer src="global.js"></script>
+<link rel="stylesheet" href="service.css">
+<link rel="stylesheet" href="privacy.css">
+<script src="privacy.js" defer></script>
+<script src="service.js" defer></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+<symbol viewBox="0 0 24 24" id="phone"><path d="M5 3h3.2l2.4 5.3-2.5 2a16 16 0 0 0 5.6 5.6l2-2.5 5.3 2.4V19a2 2 0 0 1-2 2C10.8 21 3 13.2 3 5a2 2 0 0 1 2-2Z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="van" viewBox="0 0 24 24"><path d="M2 5h13v12H9m-4 0H2v-5m13-4h4l3 5v4h-1.6M15 17h1.4M2 8h7M1 11h5"/><circle cx="7" cy="17.5" r="2.1"/><circle cx="18.5" cy="17.5" r="2.1"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="logo" viewBox="0 0 44 44"><g stroke="currentColor" fill="none" stroke-width="5.6"><path d="M37 12a18 18 0 1 0 2.5 14H22"/><path stroke-width="3.7" d="M30 16a10 10 0 1 0-5 15.6"/></g></symbol>
+</svg>
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg>Global<span>Szerviz</span></a>
+<nav id="menu" aria-label="Főmenü">
+<a href="#hibabejelentes">Hibabejelentés</a>
+<a href="#szolgaltatasok">Szolgáltatások</a><a href="#markak">Márkák</a><a href="#garancia">Garancia</a><a href="#kiszallas">Kiszállási díj</a><a href="#kapcsolat">Kapcsolat</a>
+</nav>
+<a class="button headcall" href="tel:+36309150544" aria-label="Helyszíni kiszállás, +36 30 915 0544"><svg class="icon"><use href="#phone"/></svg><span>+36 30 915 0544</span></a>
+<button id="toggle" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása"><svg class="icon" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button>
+</div>
+</header>
+<main>
+<section class="hero">
+<div class="photo" role="region" aria-label="Javítások képekben" aria-roledescription="képgaléria">
+<img class="current" width="1536" height="1024" src="feher-mosogep.webp" fetchpriority="high" alt="A szerelő lámpával ellenőrzi a mosógép ajtótömítését.">
+<img width="1536" height="1024" src="kavegep.webp" fetchpriority="low" aria-hidden="true" alt="A szerelő a kávégép kiszerelt főzőegységét vizsgálja a műhelyben.">
+<img width="1536" height="1024" src="mosogatogep.webp" fetchpriority="low" aria-hidden="true" alt="A szerelő a mosogatógép alsó szórókarját ellenőrzi.">
+<div class="slideControls" role="group" aria-label="Képváltás" hidden>
+<button type="button" id="motion" aria-label="Diavetítés szüneteltetése"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+<button type="button" aria-label="Mosógép" title="Mosógép" aria-pressed="true"></button>
+<button type="button" aria-label="Kávégép" title="Kávégép" aria-pressed="false"></button>
+<button type="button" aria-label="Mosogatógép" title="Mosogatógép" aria-pressed="false"></button>
+</div></div>
+<div class="wrap">
+<div class="copy">
+<div class="eyebrow"><svg class="icon"><use href="#pin"/></svg>Hódmezővásárhely</div>
+<h1>Ha elromlik,<br><em>mi segítünk.</em></h1>
+<p>Háztartási kis- és nagygépek javítása, bevizsgálása és karbantartása otthonában vagy szervizünkben.</p>
+<div class="actions"><a class="button" href="tel:+36309150544"><svg class="icon"><use href="#phone"/></svg>Hívás most</a><a class="button outline" href="#hibabejelentes">Hibabejelentés</a></div>
+</div></div>
+</section>
+<div class="info"><div class="wrap facts">
+<a href="#kapcsolat"><svg class="icon"><use href="#pin"/></svg><div><strong>Szervizünk címe</strong><span>Hódmezővásárhely, Zrínyi u. 7.</span></div></a>
+<a href="#kapcsolat"><svg class="icon"><use href="#clock"/></svg><div><strong>Nyitvatartás</strong><span>Hétfőtől péntekig 9:00–17:00</span></div></a>
+<a href="tel:+36309150544"><svg class="icon"><use href="#van"/></svg><div><strong>Helyszíni kiszállás</strong><span>+36 30 915 0544</span></div></a>
+</div></div>
+<section id="hibabejelentes" class="intake">
+<div class="wrap section form-layout">
+<div class="intro">
+<h2>Hibabejelentés</h2>
+<p>Próbálja ki a hibabejelentőt mintaadatokkal. Javítást telefonon kérhet.</p>
+<a class="textlink" href="#garancia">Garanciális a gép? Keresse meg a gyártót</a>
+<div id="kiszallas" class="estimator">
+<h3><svg class="icon"><use href="#van"/></svg>Kiszállási díj</h3>
+<label for="place">Település</label>
+<select id="place" disabled><option>Árlista betöltése…</option></select>
+<output id="cost" for="place" aria-live="polite"></output>
+<p id="priceHelp"></p>
+</div>
+</div>
+<div class="paper">
+<p id="demoWarning" class="sampleNotice">Bemutató · A bejelentést és a fotót nem küldjük el. Csak mintaadatokat használjon.</p>
+<p class="preNotice"><a class="textlink" href="tajekoztato.html#adatvedelem" target="_blank" rel="noopener">Adatkezelési tájékoztató</a></p>
+<form id="ticket" autocomplete="off">
+<div id="steps" aria-label="A bejelentés lépései"><span>1. Készülék</span><span>2. Hiba és fotó</span><span>3. Kapcsolat</span></div>
+<fieldset>
+<legend>Melyik készülékkel van gond?</legend>
+<div class="pair">
+<label>Készülék<select id="device" required><option value="">Válasszon készüléket</option></select></label>
+<label>Márka<select id="brand" required><option value="">Válasszon márkát</option></select></label>
+</div>
+<label hidden>Egyéb készülék<input maxlength="80" id="customDevice" placeholder="Készülék neve"></label>
+<label hidden>Egyéb márka<input maxlength="80" id="customBrand" placeholder="Márka neve"></label>
+<label>Hibajelenség<select id="symptom" required disabled><option value="">Először válasszon készüléket</option></select></label>
+<label hidden>Mi a hiba?<input id="customSymptom" maxlength="120"></label>
+<p class="hint" id="warrantyHint" hidden></p>
+</fieldset>
+<fieldset hidden disabled>
+<legend>Mit tapasztalt?</legend>
+<label>A hiba részletei, típusszám vagy hibakód (opcionális)<textarea id="notes" rows="3" maxlength="1400" placeholder="Mikor jelentkezik a hiba? Mit mutat a kijelző?"></textarea></label>
+<label class="upload" id="uploadBox">
+<svg class="icon" viewBox="0 0 24 24"><path d="M3 6h4l2-3h6l2 3h4v14H3Z"/><circle cx="12" cy="13" r="4"/></svg>
+<span>Adattábla fotójának előnézete<small>Opcionális · JPG, PNG vagy WebP, legfeljebb 12 MB</small></span>
+<input id="plate" type="file" accept="image/jpeg,image/png,image/webp">
+</label>
+<div id="photoLine" hidden><img alt="A kiválasztott adattábla" id="preview"><button type="button" class="textlink" id="clearPhoto">Fotó eltávolítása</button></div>
+<p class="hint">Csak a típusszámot és a gyári számot tartalmazó címkét fényképezze le. Személyes irat ne szerepeljen a képen.</p>
+<label class="agree" hidden id="photoConsentBox"><input id="photoConsent" type="checkbox"><span>A képet csak az előnézetben használom.</span></label>
+</fieldset>
+<fieldset hidden disabled>
+<legend>Kapcsolati mintaadatok</legend>
+<div class="pair">
+<label>Név<input id="customer" readonly value="Minta Anna" autocomplete="name" required maxlength="100"></label>
+<label>Település<input id="town" value="Hódmezővásárhely" autocomplete="address-level2" list="towns" required maxlength="100"></label>
+</div>
+<datalist id="towns"></datalist>
+<div class="pair">
+<label>Telefonszám<input type="tel" id="tel" readonly value="+36 00 000 0000" autocomplete="tel" required maxlength="30" placeholder="+36 30 123 4567"></label>
+<label><span id="emailLabel">E-mail-cím</span><input type="email" id="email" readonly value="minta@example.com" autocomplete="email" required maxlength="180"></label>
+</div>
+<div class="review" id="review"></div>
+<p id="mailHelp" class="hint"></p>
+<input name="website" type="text" tabindex="-1" hidden autocomplete="off">
+<label class="agree"><input id="agree" type="checkbox" required> <span>Megismertem az <a class="textlink" href="tajekoztato.html#adatvedelem" target="_blank" rel="noopener">adatkezelési tájékoztatót</a>, és tudomásul veszem, hogy ez egy bemutató.</span></label>
+</fieldset>
+<p id="formError" class="error" role="alert"></p>
+<div class="stepButtons"><button id="previous" type="button" class="textlink" hidden>Vissza</button><button id="next" type="submit" class="button">Tovább</button></div>
+</form>
+<div id="success" hidden tabindex="-1" role="status">
+<h3>Elkészült a mintabejelentés</h3><p>Mintaazonosító</p><strong id="reference"></strong>
+<p id="delivery"></p><p id="afterReport">A részletekről telefonon egyeztetünk.</p>
+<a class="textlink" id="download" download>Minta letöltése</a>
+<button id="restart" class="button">Új próba</button>
+</div>
+</div></div></section>
+<section class="section wrap" id="szolgaltatasok">
+<h2>Mit javítunk?</h2>
+<div class="services">
+<details id="nagy-keszulekek" open><summary><svg class="icon" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="14" r="5"/><path d="M7 6h1m3 0h1m3 0h2M8 14q2-1.8 4 0t4 0"/></svg>Nagygépek</summary>
+<div>
+<p><strong>A nagygépeket elsősorban az Ön otthonában javítjuk.</strong> Ha a javításhoz műhelyre van szükség, gondoskodunk a készülék szervizbe szállításáról is.</p>
+<p>Márkától és típustól függetlenül bevizsgáljuk és javítjuk az alábbi készülékeket.</p>
+<ul>
+<li>Mosógépek és szárítógépek</li>
+<li>Mosogatógépek</li>
+<li>Villanytűzhelyek, mikrohullámú sütők, kerámia- és indukciós főzőlapok</li>
+</ul>
+<p>Új készülék beüzemelését is kérheti. Időpontért hívja a <a href="tel:+36309150544">+36 30 915 0544</a> számot.</p>
+</div></details>
+<details id="kisgepek"><summary><svg class="icon" viewBox="0 0 24 24"><path d="M5 3h13l-2 13H8L6 3M7 7h5m-4 4h3m-3 5-2 5h12l-2-5m2-11h3v6l-4 1M4 3h15"/></svg>Kisgépek</summary>
+<div>
+<p><strong>Csere előtt érdemes bevizsgáltatni a készüléket.</strong> Gyakran javítható a hiba, így tovább használhatja a megszokott gépet. Márkától függetlenül vállaljuk a kisgépek javítását és karbantartását.</p>
+<ul>
+<li><strong>Konyhai gépek</strong> – turmixgép, konyhai robotgép, kenyérsütő, kenyérpirító, mikrohullámú sütő, kávéfőző és teafőző.</li>
+<li><strong>Takarítás és ruhaápolás</strong> – porszívó, takarítógép, vasaló és centrifuga.</li>
+<li><strong>Hajápolás</strong> – hajszárító, hajvasaló és hajsütő.</li>
+<li><strong>Kerti gépek</strong> – elektromos meghajtású készülékek.</li>
+</ul>
+<p>A gépet hétfőtől péntekig 9 és 17 óra között adhatja le Hódmezővásárhelyen, a Zrínyi utca 7. alatt. Indulás előtt kérjük, egyeztessen velünk a <a href="tel:+3662230110">+36 62 230 110</a> számon.</p>
+</div></details>
+<details id="kavegepek"><summary><svg class="icon" viewBox="0 0 24 24"><path d="M3 9h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6zM17 10h2a3 3 0 0 1 0 6h-2M6 2v3m4-3v3m4-3v3"/></svg>Kávégépek</summary>
+<div>
+<p><strong>Automata és kapszulás kávégépeket, valamint őrölt kávéval működő kávéfőzőket is javítunk.</strong> Márkától függetlenül vállaljuk a készülékek tisztítását és karbantartását is.</p>
+<p>Ha a gép szivárog, nem főz kávét, vagy hibakódot jelez, hívjon minket a <a href="tel:+3662230110">+36 62 230 110</a> számon. Hívás előtt készítse elő a gép márkáját, típusszámát és az esetleges hibakódot.</p>
+</div></details>
+</div>
+</section>
+<section class="brands" id="markak"><div class="wrap section">
+<h2>Márkaszerviz</h2>
+<p>A felsorolt márkákhoz területi garanciális szervizként is segítséget nyújtunk. A hibabejelentéshez keresse meg készüléke márkáját a <a href="#garancia">garanciális ügyintézésnél</a>. Ha ott nem találja, hívja szervizünket.</p>
+<ul><li>Whirlpool</li><li>Candy</li><li>Indesit</li><li>Ariston</li><li>Hotpoint</li><li>Beko</li><li>Fagor</li><li>Gorenje</li><li>Teka</li><li>ETA</li><li>MTD</li><li>Hausmeister</li><li>Ardo</li></ul>
+<p>Alkatrészek külön értékesítésével nem foglalkozunk.</p></div></section>
+<section id="garancia" class="section wrap warranty" aria-labelledby="garancia-cim">
+<h2 id="garancia-cim">Garanciális ügyintézés menete</h2>
+<p>A hibát az alábbi elérhetőségeken jelentse be a készülék gyártójánál.</p>
+<div class="lookup"><label for="wBrand">Garanciális szervizkereső</label>
+<select id="wBrand"><option value="">Összes gyártói elérhetőség</option></select></div>
+<p id="wResult" aria-live="polite" hidden>Ehhez a márkához nincs külön megadott hibabejelentő. A lehetőségekről érdeklődjön szervizünkben a <a href="tel:+3662230110" class="textlink">+36 62 230 110</a> számon.</p>
+<div class="makers"><article class="maker" data-brand="Gorenje" aria-labelledby="logo-gorenje"><h3 id="logo-gorenje"><img loading="lazy" src="logok/gorenje.webp" alt="Gorenje"></h3><div class="brandContacts"><a class="hotline" href="tel:+3616777699" aria-label="Gorenje ügyfélszolgálat, 06 1 677 7699"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg>06 1 677 7699</a><a class="support-mail" href="mailto:ugyfelszolgalat@gorenje.hu"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg><span>ugyfelszolgalat@gorenje.hu</span></a></div><div class="procedure"><p>Háztartási nagygépek javításához a Gorenje ügyfélszolgálatán kérhet kiszállást.</p></div></article><article class="maker" data-brand="Hisense" aria-labelledby="logo-hisense"><h3 id="logo-hisense"><img loading="lazy" src="logok/hisense.webp" alt="Hisense"></h3><div class="brandContacts"><a class="hotline" href="tel:+3616777467" aria-label="Hisense ügyfélszolgálat, 06 1 677 7467"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg>06 1 677 7467</a><a class="support-mail" href="mailto:support.hun@hisense-europe.com"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg><span>support.hun@hisense-europe.com</span></a></div><div class="procedure"><p class="hours"><svg class="icon" aria-hidden="true"><use href="#clock"/></svg>Hétfő–péntek, 9:00–18:00</p></div></article><article class="maker" data-brand="Candy" aria-labelledby="logo-candy"><h3 id="logo-candy"><img loading="lazy" src="logok/candy.webp" alt="Candy"></h3><div class="brandContacts"><a class="hotline" href="tel:+3614132191" aria-label="Candy ügyfélszolgálat, 06 1 413 2191"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg>06 1 413 2191</a><a class="support-mail" href="mailto:ugyfelszolgalat@candy-hoover.com"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg><span>ugyfelszolgalat@candy-hoover.com</span></a></div><div class="procedure"><p class="hours"><svg class="icon" aria-hidden="true"><use href="#clock"/></svg>Hétfő–péntek, 9:00–17:00</p><p>Hívás előtt készítse elő a készülék <strong>16 jegyű gyári számát</strong>, modellszámát és típusszámát, valamint a vásárlást igazoló bizonylatot. Az adatokat és a bizonylatot csak az ügyintéző kérésére küldje el e-mailben.</p></div></article><article class="maker" data-brand="Haier" aria-labelledby="logo-haier"><h3 id="logo-haier"><img loading="lazy" src="logok/haier.webp" alt="Haier"></h3><div class="brandContacts"><a class="hotline" href="tel:+3612552202" aria-label="Haier ügyfélszolgálat, 06 1 255 2202"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg>06 1 255 2202</a></div><div class="procedure"><p>Hívás előtt készítse elő a készülék <strong>sorozatszámát</strong> és a vásárlás dátumát.</p></div></article>
+</div>
+</section>
+<section id="menet" class="section wrap"><h2>A javítás menete</h2>
+<ol><li><h3>Hibabejelentés</h3><p>Hívjon minket, vagy próbálja ki a <a class="textlink" href="#hibabejelentes">hibabejelentőt</a>. A típusszám és a hibakód segíti a beazonosítást.</p></li>
+<li><h3>Helyszín kiválasztása</h3><p>Megbeszéljük, hogy otthonában vizsgáljuk meg a gépet, vagy érdemes behoznia a szervizbe.</p></li>
+<li><h3>Bevizsgálás és javítás</h3><p>Megkeressük a hiba okát, és egyeztetünk Önnel a javítás lehetőségeiről.</p></li></ol></section>
+<section id="kapcsolat"><div class="section wrap contact"><div>
+<h2>Kapcsolat</h2>
+<p>Hétfőtől péntekig 9:00–17:00 között várjuk hívását. Hétvégén zárva tartunk. Személyes ügyintézés előtt kérjük, egyeztessen velünk.</p>
+<a href="tel:+3662230110"><svg class="icon"><use href="#phone"/></svg><span>Szerviz<strong>+36 62 230 110</strong></span></a>
+<a href="tel:+36309150544"><svg class="icon"><use href="#van"/></svg><span>Rácz András · Helyszíni kiszállás<strong>+36 30 915 0544</strong></span></a>
+<a href="mailto:globalszerviz@gmail.com"><svg class="icon"><use href="#mail"/></svg><span>E-mail<strong>globalszerviz@gmail.com</strong></span></a></div>
+<div class="location"><div id="mapSlot"><div><strong>Google Térkép</strong><p>A térkép betöltéséhez engedélyezze a Google Térképet.</p><button class="textlink" data-preferences>Térkép beállításai</button></div></div>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=Zr%C3%ADnyi+utca+7%2C+H%C3%B3dmez%C5%91v%C3%A1s%C3%A1rhely" target="_blank" rel="noopener"><svg class="icon"><use href="#pin"/></svg><span>6800 Hódmezővásárhely, Zrínyi u. 7.<strong>Útvonaltervezés</strong></span></a>
+</div></div></section>
+</main>
+<footer class="wrap"><a class="brand" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg>Global<span>Szerviz</span></a><p>A vállalási feltételek a készülék típusától, állapotától és a hiba jellegétől függhetnek.</p></footer>
+<div class="wrap legalLinks baseLinks"><a href="tajekoztato.html#adatvedelem">Adatkezelés</a><a href="tajekoztato.html#impresszum">Impresszum</a><a href="tajekoztato.html#adatkeres">Adatvédelmi kérelem</a><a href="tajekoztato.html#sutik">Sütitájékoztató</a><button data-preferences>Sütibeállítások</button><a href="review.html">Google-értékelés</a></div>
+</body></html>
